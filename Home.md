@@ -5,4 +5,4 @@ Find more stuff on pentagame.org.
 
 [Geometry](https://github.com/penta-jan/Pentagame-Rulesheets/wiki/Geometry)
 
-[Notaton](Move and stop Notation)
+[Move and stop Notation](https://github.com/penta-jan/Pentagame-Rulesheets/wiki/Notation)
